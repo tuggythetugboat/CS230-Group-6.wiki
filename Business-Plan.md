@@ -41,9 +41,11 @@ _**Funding opportunities**_
 
 - Tv shows: Go to the tv show shark tank to expose our product to the public with the popular tv show as well as try to convince one of the “sharks” to invest in our company and help us make our company successful.
 
-- co-development possibilities with other companies (maybe you can make a Nike version of your headphones) Partner up with Facebook in order to have a cross-platform. Where people that use our systems can interact with people with Facebooks system and vice versa.
-- Special conferences, trade meetings where you could present your product/service We can go to the E3 exhibition: E3 is a trade event for the video game industry. The Entertainment Software Association organizes and presents E3, which many developers, publishers, hardware and accessory manufacturers use to introduce and advertise upcoming games and game-related merchandise to retailers and to members of the press. (URL:  [https://e3expo.com](https://e3expo.com/))
-- Giveaways, hackathons, promotional deals, etc. We can have pre-order deals when our product is about to come out. We can also have deals during holidays or black Friday. We can create a website in order for people to see the specs of our products and enter giveaways if they provide us with their information. We can go to the “API World 2022 Hackathon” that will happen in October of this year. Here is the link:  [https://www.eventbrite.com/e/api-world-2022-hackathon-registration-271405580397](https://www.eventbrite.com/e/api-world-2022-hackathon-registration-271405580397)
+- Co-Development: _**Partner up with Facebook in order to have a cross-platform. Where people that use our systems can interact with people with Facebooks system and vice versa.**_
+
+- Special conferences, trade meetings where you could present your product/service: _**We can go to the E3 exhibition: E3 is a trade event for the video game industry. The Entertainment Software Association organizes and presents E3, which many developers, publishers, hardware and accessory manufacturers use to introduce and advertise upcoming games and game-related merchandise to retailers and to members of the press.**_ (URL:  [https://e3expo.com](https://e3expo.com/))
+
+- Giveaways, hackathons, promotional deals, etc. _**We can have pre-order deals when our product is about to come out. We can also have deals during holidays or black Friday. We can create a website in order for people to see the specs of our products and enter giveaways if they provide us with their information. We can go to the “API World 2022 Hackathon” that will happen in October of this year. Here is the link:**_  [https://www.eventbrite.com/e/api-world-2022-hackathon-registration-271405580397](https://www.eventbrite.com/e/api-world-2022-hackathon-registration-271405580397)
 
 
 
