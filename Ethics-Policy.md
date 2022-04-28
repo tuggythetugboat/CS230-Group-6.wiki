@@ -1,7 +1,7 @@
 
 ## Core Items 
 
-- Transparency: One cannot achieve to be honest without also being transparent. We don't like to hide things from our customers. We will always aim to be as transparent as possible. If there is something you need to know about our products, we will tell you. Our employees work very hard to bring you the best experience when it comes to virtual reality. We don't like to hide things from our customers. Our company is built for the people, by the people.
+- _**Transparency:**_ One cannot achieve to be honest without also being transparent. We don't like to hide things from our customers. We will always aim to be as transparent as possible. If there is something you need to know about our products, we will tell you. Our employees work very hard to bring you the best experience when it comes to virtual reality. We don't like to hide things from our customers. Our company is built for the people, by the people.
 
 - Growth: We are always looking for things we can do as a company to grow and experiment with different technologies in order to create innovative products that the people will enjoy. We work very hard everyday in order to continue pushing this technology forward and develop new strategies in order to create something new. We may encounter challenges when trying to expand our knowledge on what is possible, but any challenge we may come across will help us learn and teach us that if we are persistent and work hard, we are able to achieve things no one has achieved. Because expanding our minds today will make tomorrow’s problems easier to solve.
 
