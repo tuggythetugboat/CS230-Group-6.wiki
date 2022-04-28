@@ -46,11 +46,13 @@ _**Go to the tv show shark tank to expose our product to the public with the pop
 <img width="137" alt="Screen Shot 2022-04-28 at 12 56 06 PM" src="https://user-images.githubusercontent.com/98848697/165835097-7ce9d1f6-d770-494d-8b3a-9b9a8aae0925.png">
 
 - Priya Gundapu, is another software developer in the Oasis company. She is a student at Cal State East Bay, and has experience in Python, Java and Ruby. She has also taken courses on machine learning and robotic process automation to better learn how we can help improve our generation’s technology. She is an important part of OASIS. She is a dedicated individual who can easily work with other software developers to not only program, but also develop and test our VR headsets.
+<img width="115" alt="Screen Shot 2022-04-28 at 1 01 07 PM" src="https://user-images.githubusercontent.com/98848697/165835869-658a67e1-be2b-4caa-9f11-cecd8895cbce.png">
+
 
 - Colton Baga is another software developer at Oasis. He is also a student at Cal State East Bay and has experience with C++, Python, and some game design software. His job is to help research and implement new features for our VR headsets. These features will slowly roll out to the consumers via updates on our Oasis VR headsets.
 
 - Doris Wong is a software developer at Oasis. She received her bachelor’s degree in computer science at California State East Bay. Doris brings her knowledge developing C/C++ code for Arduino, Teensy, and Pi to fully leverage the resources on headsets by creating software that more efficiently utilizes the flow of data in chipsets. Doris is dedicated to creating a human optic system delivering an immersive experience with high visual headsets.
-
+<img width="112" alt="Screen Shot 2022-04-28 at 1 01 27 PM" src="https://user-images.githubusercontent.com/98848697/165835923-db524d70-a101-4512-907c-01397e852831.png">
 
 
 
