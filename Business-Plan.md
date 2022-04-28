@@ -94,7 +94,8 @@ _**Objective: Sell double the number of preorders by the end of the year.**_
 
 _**Objective: Triple the number of sales next year.**_
 
-- Key results: Monitor how many products we have sold and the amount of demand we get throughout the year. And go half way through our objective by June. -Result: We were able to push the sales by a good margin on certain important dates like black Friday, Christmas and other holidays. We were able to reach our goal of tripling the sales of last year because of the exposure our product has been getting.
+- Key results: Monitor how many products we have sold and the amount of demand we get throughout the year. And go half way through our objective by June. 
+-Result: We were able to push the sales by a good margin on certain important dates like black Friday, Christmas and other holidays. We were able to reach our goal of tripling the sales of last year because of the exposure our product has been getting.
 
 _**Objective: Make 100 collaborations with companies, social media starts, actors, and other important people by the end of the year.**_
 
