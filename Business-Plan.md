@@ -1,5 +1,5 @@
-## Part A
+## Company Name (A)
 
 
 
-## Part B
+## Long Term Vision Statement
