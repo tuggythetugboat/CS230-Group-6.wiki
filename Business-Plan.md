@@ -35,11 +35,11 @@ _**Who else can we partner up to help with our product?**_
 
 _**Funding opportunities**_
 
-- Crowdfunding: We can create a presentation for our product and present it to the public in order to create exposure and hype for our product and receive donations from those people who are excited for this product.**_
+- Crowdfunding: We can create a presentation for our product and present it to the public in order to create exposure and hype for our product and receive donations from those people who are excited for this product.
 
-- Government funds: We can start our company with the help of government funds. We just have to request one through this website.**_
+- Government funds: We can start our company with the help of government funds. We just have to request one through this website.
 
-- Tv shows: Go to the tv show shark tank to expose our product to the public with the popular tv show as well as try to convince one of the “sharks” to invest in our company and help us make our company successful.**_
+- Tv shows: Go to the tv show shark tank to expose our product to the public with the popular tv show as well as try to convince one of the “sharks” to invest in our company and help us make our company successful.
 
 - co-development possibilities with other companies (maybe you can make a Nike version of your headphones) Partner up with Facebook in order to have a cross-platform. Where people that use our systems can interact with people with Facebooks system and vice versa.
 - Special conferences, trade meetings where you could present your product/service We can go to the E3 exhibition: E3 is a trade event for the video game industry. The Entertainment Software Association organizes and presents E3, which many developers, publishers, hardware and accessory manufacturers use to introduce and advertise upcoming games and game-related merchandise to retailers and to members of the press. (URL:  [https://e3expo.com](https://e3expo.com/))
