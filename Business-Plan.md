@@ -25,8 +25,13 @@ _**What is the purpose, values and mission? How can the startup have an impact? 
 
 ## External Opportunities 
 
-- Crowdfunding:
+- Opportunities like co-marketing (i.e. how your new headphones work great with Nike shoes for a great workout) We can say that we partnered up with google to bring good camera quality and video for our VR headsets and easy to use features with google assistance.
 
+- Who else can we partner up to help with our product? We can partner up with social media stars in order to promote and reach a diverse number of audiences.
+
+- funding opportunities you found (through government, VCs, Angel investors, etc),
+
+- Crowdfunding:
 
 _**We can create a presentation for our product and present it to the public in order to create exposure and hype for our product and receive donations from those people who are excited for this product.**_
 
