@@ -13,7 +13,11 @@
 ## Board 
 
 - _**Michael Antonov:**_ Michael was the co-founder and Chief Software Architect at Oculus, which became a part of Facebook in 2014. At Oculus, Michael led the software team for Oculus Rift DK1 and DK2, including the rendering runtime, game engine integrations and public APIs of the Oculus SDK. We would like Michael Antonov on our board in order to work together and make a VR headset with his knowledge on creating what today is Oculus.
+![antonov](https://user-images.githubusercontent.com/98848583/165842009-5955929c-1b8c-42aa-8b08-3b90b138c4cc.png)
 
 - _**Daniel Alegre:**_ Daniel is the Chief Operating Officer of Activision (video game publisher) since April 2020. We would like to have him on our board to work together with other video game developers and together create video games that are compatible with our VR system.
+![Daniel_Alegre](https://user-images.githubusercontent.com/98848583/165842047-3fb13e2e-d326-4374-afae-56c062926f88.jpg)
 
 - _**Sam Houser:**_ Sam Houser is a British video game producer. He is the co-founder and president of Rockstar Games and one of the creative driving forces behind the games in the Grand Theft Auto franchise. Just like Daniel Alegre, we would like to work together with Sam Houser in order to create video games that our customers would find exciting and would like to play.
+![Sam_Houser_at_Rockstar_Games](https://user-images.githubusercontent.com/98848583/165842172-be7264a6-1c3c-4821-9fcb-49c7a16631b4.png)
+
