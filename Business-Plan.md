@@ -27,9 +27,9 @@ _**What is the purpose, values and mission? How can the startup have an impact? 
 
 _**Opportunities like co-marketing (i.e. how your new**_
 
--We can say that we partnered up with google to bring good camera quality and video for our VR headsets and easy to use features with google assistance.
+- We can say that we partnered up with google to bring good camera quality and video for our VR headsets and easy to use features with google assistance.
 
-_**Who else can we partner up to help with our product? 
+_**Who else can we partner up to help with our product?**_
 
 - We can partner up with social media stars in order to promote and reach a diverse number of audiences.**_
 
