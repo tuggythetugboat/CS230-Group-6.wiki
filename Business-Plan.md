@@ -1,11 +1,11 @@
-## Company Name (A)
+## Company Name 
 
 O A S I S
 
 
 
 
-## Long Term Vision Statement (B)
+## Long Term Vision Statement 
 
 1. What are the goals? Our goal is to give people the best experience when using our VR headsets. We have developed a VR headset with the latest technology, cameras, sensors and software to give our customers a flawless experience when using Oasis VR headsets.
 
@@ -17,13 +17,7 @@ O A S I S
 
 
 
-## External Opportunities (C)
-
-- Opportunities like co-marketing (i.e. how your new headphones work great with Nike shoes for a great workout) We can say that we partnered up with google to bring good camera quality and video for our VR headsets and easy to use features with google assistance.
-
-- Who else can we partner up to help with our product? We can partner up with social media stars in order to promote and reach a diverse number of audiences.
-
-- funding opportunities you found (through government, VCs, Angel investors, ETC.),
+## External Opportunities 
 
 - Crowdfunding:
 
@@ -46,26 +40,23 @@ _**Go to the tv show shark tank to expose our product to the public with the pop
 
 
 
-## Teams  (D)
+## Teams  
 
 - Daniel Leal, is one of the software developers in the Oasis. He is a student at Cal State East bay with experience on C++ and Java. He has also taken a couple of courses on Arduino systems in order to explore how sensors interact with the real world and learn what we can do with the technology that we have today. He has studied abroad and is an important part of Oasis. Daniel is a dedicated individual that works hard with other software developers to program, test and develop an easy to use interface for our VR headsets.
-     <img width="137" alt="Screen Shot 2022-04-28 at 12 56 06 PM" src="https://user-images.githubusercontent.com/98848697/165835097-7ce9d1f6-d770-494d-8b3a-9b9a8aae0925.png">
+<img width="137" alt="Screen Shot 2022-04-28 at 12 56 06 PM" src="https://user-images.githubusercontent.com/98848697/165835097-7ce9d1f6-d770-494d-8b3a-9b9a8aae0925.png">
 
 - Priya Gundapu, is another software developer in the Oasis company. She is a student at Cal State East Bay, and has experience in Python, Java and Ruby. She has also taken courses on machine learning and robotic process automation to better learn how we can help improve our generation’s technology. She is an important part of OASIS. She is a dedicated individual who can easily work with other software developers to not only program, but also develop and test our VR headsets.
-<img width="117" alt="Screen Shot 2022-04-28 at 12 57 49 PM" src="https://user-images.githubusercontent.com/98848697/165835337-22dcf9fd-adbb-4dfb-ab8f-c69a8fc89a38.png">
-
 
 - Colton Baga is another software developer at Oasis. He is also a student at Cal State East Bay and has experience with C++, Python, and some game design software. His job is to help research and implement new features for our VR headsets. These features will slowly roll out to the consumers via updates on our Oasis VR headsets.
 
 - Doris Wong is a software developer at Oasis. She received her bachelor’s degree in computer science at California State East Bay. Doris brings her knowledge developing C/C++ code for Arduino, Teensy, and Pi to fully leverage the resources on headsets by creating software that more efficiently utilizes the flow of data in chipsets. Doris is dedicated to creating a human optic system delivering an immersive experience with high visual headsets.
-<img width="115" alt="Screen Shot 2022-04-28 at 12 58 34 PM" src="https://user-images.githubusercontent.com/98848697/165835462-5928d861-7a2f-46b5-accf-6d7ce56cf749.png">
 
 
 
 
 
 
-## Strategy (E)
+## Strategy 
 
 _**Objective: Announce our product and get 50,000 pre-orders.**_
 
@@ -97,6 +88,6 @@ _**Objective: make 100 collaborations with companies, social media starts, actor
 
 
 
-## Slogan (F)
+## Slogan 
 
 Join the Community, Find Your Oasis
