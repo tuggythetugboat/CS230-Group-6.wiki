@@ -31,7 +31,7 @@ _**Opportunities like Co-Marketing**_
 
 _**Who else can we partner up to help with our product?**_
 
-- We can partner up with social media stars in order to promote and reach a diverse number of audiences.**_
+- We can partner up with social media stars in order to promote and reach a diverse number of audiences.
 
 _**Funding opportunities**_
 
