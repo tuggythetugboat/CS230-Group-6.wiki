@@ -45,11 +45,11 @@ _**Funding opportunities**_
 
 - _**Special conferences, trade meetings where you could present your product/service:**_     We can go to the E3 exhibition. E3 is a trade event for the video game industry. The Entertainment Software Association organizes and presents E3, which many developers, publishers, hardware and accessory manufacturers use to introduce and advertise upcoming games and game-related merchandise to retailers and to members of the press. 
 
-URL: [https://e3expo.com](https://e3expo.com/)
+_**URL:**_ [https://e3expo.com](https://e3expo.com/)
 
 - _**Giveaways, hackathons, promotional deals, etc:**_    We can have pre-order deals when our product is about to come out. We can also have deals during holidays or black Friday. We can create a website in order for people to see the specs of our products and enter giveaways if they provide us with their information. We can go to the “API World 2022 Hackathon” that will happen in October of this year. 
 
-URL:[https://bit.ly/3LsZbLI](https://bit.ly/3LsZbLI)
+_**URL:**_ [https://bit.ly/3LsZbLI](https://bit.ly/3LsZbLI)
 
 
 
