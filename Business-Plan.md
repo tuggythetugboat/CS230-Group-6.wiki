@@ -70,7 +70,8 @@ Colton Baga is another software developer at Oasis. He is also a student at Cal 
 
 Doris Wong is a software developer at Oasis. She received her bachelor’s degree in computer science at California State East Bay. Doris brings her knowledge developing C/C++ code for Arduino, Teensy, and Pi to fully leverage the resources on headsets by creating software that more efficiently utilizes the flow of data in chipsets. Doris is dedicated to creating a human optic system delivering an immersive experience with high visual headsets.
 
-<img width="134" alt="Screen Shot 2022-04-28 at 1 10 36 PM" src="https://user-images.githubusercontent.com/98848697/165837320-26699f36-7a8e-4f1a-b9a8-f532c709db4e.png">
+<img width="144" alt="Screen Shot 2022-04-28 at 1 30 05 PM" src="https://user-images.githubusercontent.com/98848697/165840615-20a0f857-6f76-4876-86ce-bc768526ac66.png">
+
 
 
 
