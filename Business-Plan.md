@@ -47,7 +47,6 @@ _**Funding opportunities**_
 URL: [https://e3expo.com](https://e3expo.com/)
 
 - _**Giveaways, hackathons, promotional deals, etc:**_    We can have pre-order deals when our product is about to come out. We can also have deals during holidays or black Friday. We can create a website in order for people to see the specs of our products and enter giveaways if they provide us with their information. We can go to the “API World 2022 Hackathon” that will happen in October of this year. 
-
 URL:[https://www.eventbrite.com/e/api-world-2022-hackathon-registration-271405580397](https://www.eventbrite.com/e/api-world-2022-hackathon-registration-271405580397)
 
 
