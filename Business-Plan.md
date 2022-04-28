@@ -41,7 +41,7 @@ _**Funding opportunities**_
 
 - Tv shows: Go to the tv show shark tank to expose our product to the public with the popular tv show as well as try to convince one of the “sharks” to invest in our company and help us make our company successful.
 
-- Co-Development: _**Partner up with Facebook in order to have a cross-platform. Where people that use our systems can interact with people with Facebooks system and vice versa.**_
+- _**Co-Development:**_ Partner up with Facebook in order to have a cross-platform. Where people that use our systems can interact with people with Facebooks system and vice versa.
 
 - Special conferences, trade meetings where you could present your product/service: _**We can go to the E3 exhibition: E3 is a trade event for the video game industry. The Entertainment Software Association organizes and presents E3, which many developers, publishers, hardware and accessory manufacturers use to introduce and advertise upcoming games and game-related merchandise to retailers and to members of the press.**_ (URL:  [https://e3expo.com](https://e3expo.com/))
 
