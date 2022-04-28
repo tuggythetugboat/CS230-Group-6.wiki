@@ -41,7 +41,7 @@ _**Funding opportunities**_
 
 - _**Tv shows:**_     Go to the tv show shark tank to expose our product to the public with the popular tv show as well as try to convince one of the “sharks” to invest in our company and help us make our company successful.
 
-- _**Co-Development:**_    Partner up with Facebook in order to have a cross-platform. Where people that use our systems can interact with people with Facebooks system and vice versa.
+- _**Co-Development:**_    Partner up with various game developers, and companies such as Sony and Microsoft in order to provide our users with a cross-platform experience.
 
 - _**Special conferences, trade meetings where you could present your product/service:**_     We can go to the E3 exhibition. E3 is a trade event for the video game industry. The Entertainment Software Association organizes and presents E3, which many developers, publishers, hardware and accessory manufacturers use to introduce and advertise upcoming games and game-related merchandise to retailers and to members of the press. 
 
@@ -94,13 +94,13 @@ _**Objective: Sell double the number of preorders by the end of the year.**_
 
 _**Objective: Triple the number of sales next year.**_
 
-- Key results: Monitor how many products we have sold and the amount of demand we get throughout the year. And go half way through our objective by june. -Result: We were able to push the sales by a good margin on certain important dates like black friday, christmas and other holidays. We were able to reach our goal of tripling the sales of last year because of the exposure our product has been getting.
+- Key results: Monitor how many products we have sold and the amount of demand we get throughout the year. And go half way through our objective by June. -Result: We were able to push the sales by a good margin on certain important dates like black Friday, Christmas and other holidays. We were able to reach our goal of tripling the sales of last year because of the exposure our product has been getting.
 
 _**Objective: Make 100 collaborations with companies, social media starts, actors, and other important people by the end of the year.**_
 
-- Key Result: Reach out and see who is willing to collaborate with us/ Have at least 50 collaborations by July/ reach our goal by christmas. -Results: Reaching out different actors, companies, social media stars, etc. has helped us reach more customers, as product placement with the variety of companies and people that we’ve reached out to
+- Key Result: Reach out and see who is willing to collaborate with us/ Have at least 50 collaborations by July/ reach our goal by Christmas. -Results: Reaching out different actors, companies, social media stars, etc. has helped us reach more customers, as product placement with the variety of companies and people that we’ve reached out to
 
-- Experiments you will create to measure the success of your OKRs Some experiments that will help us measure the success of our OKRs are: Make surveys online to see how many people know about our product. Look at data on how our sales are going and analyze it. Analys what the public is saying about our company and products.
+- Experiments you will create to measure the success of your OKRs Some experiments that will help us measure the success of our OKRs are: Make surveys online to see how many people know about our product. Look at data on how our sales are going and analyze it. Analyze what the public is saying about our company and products.
 
 - How to differentiate from other companies in the field? One of the main things that differentiates us from other companies is our hard work to provide good quality products at an affordable price. We also want to give people what they want. So we are always hearing suggestions on how we can improve our products.
 
