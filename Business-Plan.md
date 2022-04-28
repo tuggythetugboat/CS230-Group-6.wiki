@@ -20,11 +20,11 @@ O A S I S
 
 ## External Opportunities (C)
 
-- Opportunities like co-marketing (i.e. how your new headphones work great with nike shoes for a great workout) We can say that we partnered up with google to bring good camera quality and video for our VR headsets and easy to use features with google assistance.
+- Opportunities like co-marketing (i.e. how your new headphones work great with Nike shoes for a great workout) We can say that we partnered up with google to bring good camera quality and video for our VR headsets and easy to use features with google assistance.
 
 - Who else can we partner up to help with our product? We can partner up with social media stars in order to promote and reach a diverse number of audiences.
 
-- funding opportunities you found (through government, VCs, Angel investors,etc),
+- funding opportunities you found (through government, VCs, Angel investors, ETC.),
 
 - Crowdfunding:
 
@@ -39,7 +39,7 @@ _**We can start our company with the help of government funds. We just have to r
 
 _**Go to the tv show shark tank to expose our product to the public with the popular tv show as well as try to convince one of the “sharks” to invest in our company and help us make our company successful.**_
 
-- co-development possibilities with other companies (maybe you can make a nike version of your headphones) Partner up with Facebook in order to have a cross-platform. Where people that use our systems can interact with people with facebook’s system and vice versa.
+- co-development possibilities with other companies (maybe you can make a Nike version of your headphones) Partner up with Facebook in order to have a cross-platform. Where people that use our systems can interact with people with Facebooks system and vice versa.
 - Special conferences, trade meetings where you could present your product/service We can go to the E3 exhibition: E3 is a trade event for the video game industry. The Entertainment Software Association organizes and presents E3, which many developers, publishers, hardware and accessory manufacturers use to introduce and advertise upcoming games and game-related merchandise to retailers and to members of the press. (URL:  [https://e3expo.com](https://e3expo.com/))
 - Giveaways, hackathons, promotional deals, etc. We can have pre-order deals when our product is about to come out. We can also have deals during holidays or black Friday. We can create a website in order for people to see the specs of our products and enter giveaways if they provide us with their information. We can go to the “API World 2022 Hackathon” that will happen in October of this year. Here is the link:  [https://www.eventbrite.com/e/api-world-2022-hackathon-registration-271405580397](https://www.eventbrite.com/e/api-world-2022-hackathon-registration-271405580397)
 
@@ -49,7 +49,7 @@ _**Go to the tv show shark tank to expose our product to the public with the pop
 
 ## Teams  (D)
 
-- Daniel Leal, is one of the software developers in the Oasis. He is a student at Cal State East bay with experience on C++ and Java. He has also taken a couple of courses on arduino systems in order to explore how sensors interact with the real world and learn what we can do with the technology that we have today. He has studied abroad and is an important part of Oasis. Daniel is a dedicated individual that works hard with other software developers to program, test and develop an easy to use interface for our VR headsets.
+- Daniel Leal, is one of the software developers in the Oasis. He is a student at Cal State East bay with experience on C++ and Java. He has also taken a couple of courses on Arduino systems in order to explore how sensors interact with the real world and learn what we can do with the technology that we have today. He has studied abroad and is an important part of Oasis. Daniel is a dedicated individual that works hard with other software developers to program, test and develop an easy to use interface for our VR headsets.
 
 - Priya Gundapu, is another software developer in the Oasis company. She is a student at Cal State East Bay, and has experience in Python, Java and Ruby. She has also taken courses on machine learning and robotic process automation to better learn how we can help improve our generation’s technology. She is an important part of OASIS. She is a dedicated individual who can easily work with other software developers to not only program, but also develop and test our VR headsets.
 
@@ -63,9 +63,6 @@ _**Go to the tv show shark tank to expose our product to the public with the pop
 
 
 ## Strategy (E)
-
-- Key milestones/checkpoints described by OKRs (OBJECTIVES AND KEY RESULTS) (read here about OKRS w/ Examples) as it relates to the tech product/service your company will offer. Our company’s key milestones and checkpoints
-- How to measure success metrics/measurables on your OKRs for your company. Read here about OKRs and Examples -- note Later in Item 4 you will describe
 
 _**Objective: Announce our product and get 50,000 pre-orders.**_
 
