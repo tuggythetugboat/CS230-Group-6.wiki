@@ -5,7 +5,6 @@ O A S I S
 
 
 
-
 ## Long Term Vision Statement (B)
 
 1. What are the goals? Our goal is to give people the best experience when using our VR headsets. We have developed a VR headset with the latest technology, cameras, sensors and software to give our customers a flawless experience when using Oasis VR headsets.
@@ -50,6 +49,7 @@ _**Go to the tv show shark tank to expose our product to the public with the pop
 ## Teams  (D)
 
 - Daniel Leal, is one of the software developers in the Oasis. He is a student at Cal State East bay with experience on C++ and Java. He has also taken a couple of courses on Arduino systems in order to explore how sensors interact with the real world and learn what we can do with the technology that we have today. He has studied abroad and is an important part of Oasis. Daniel is a dedicated individual that works hard with other software developers to program, test and develop an easy to use interface for our VR headsets.
+<img width="137" alt="Screen Shot 2022-04-28 at 12 56 06 PM" src="https://user-images.githubusercontent.com/98848697/165835097-7ce9d1f6-d770-494d-8b3a-9b9a8aae0925.png">
 
 - Priya Gundapu, is another software developer in the Oasis company. She is a student at Cal State East Bay, and has experience in Python, Java and Ruby. She has also taken courses on machine learning and robotic process automation to better learn how we can help improve our generation’s technology. She is an important part of OASIS. She is a dedicated individual who can easily work with other software developers to not only program, but also develop and test our VR headsets.
 
