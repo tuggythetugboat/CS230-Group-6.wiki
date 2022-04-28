@@ -9,7 +9,7 @@ O A S I S
 
 1. What are the goals? 
 
--Our goal is to give people the best experience when using our VR headsets. We have developed a VR headset with the latest technology, cameras, sensors and software to give our customers a flawless experience when using Oasis VR headsets.
+- Our goal is to give people the best experience when using our VR headsets. We have developed a VR headset with the latest technology, cameras, sensors and software to give our customers a flawless experience when using Oasis VR headsets.
 
 2. Where did your idea come from ( a class, a job, a need)? 
 
@@ -17,7 +17,7 @@ O A S I S
 
 3. What is the purpose, values and mission? How can the startup have an impact? What engages our passions? What is our passion? 
 
--Oasis is not a big company by any means. But we strive to be a company that is willing to listen and work hard to give people what they want. While also working on other important fields and subjects. If we want a better future, we also have to take care of our planet. Which is why we are constantly finding ways to bring our customers new, planet friendly products. And what is the best thing? We do include chargers in our products. What inspires us? We want to inspire new generations. Teach them that with persistence, determination and hard work we can reach our goals. To show them that failure is not something to be ashamed of, but to learn from. We want to teach the younger generations how to build a better community and a better future.
+- Oasis is not a big company by any means. But we strive to be a company that is willing to listen and work hard to give people what they want. While also working on other important fields and subjects. If we want a better future, we also have to take care of our planet. Which is why we are constantly finding ways to bring our customers new, planet friendly products. And what is the best thing? We do include chargers in our products. What inspires us? We want to inspire new generations. Teach them that with persistence, determination and hard work we can reach our goals. To show them that failure is not something to be ashamed of, but to learn from. We want to teach the younger generations how to build a better community and a better future.
 
 
 
