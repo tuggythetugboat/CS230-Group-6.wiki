@@ -11,7 +11,7 @@ _**What are the goals?**_
 
 - Our goal is to give people the best experience when using our VR headsets. We have developed a VR headset with the latest technology, cameras, sensors and software to give our customers a flawless experience when using Oasis VR headsets.
 
-_**Where did your idea come from ( a class, a job, a need)?**_ 
+_**Where did your idea come from?**_ 
 
 - There are a lot of great VR headsets out there, but we wanted to take the next big step and bring a new generation of VR headsets that will allow you to do more.
 
