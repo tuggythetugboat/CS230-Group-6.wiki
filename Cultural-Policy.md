@@ -8,4 +8,4 @@ Our company loves being a part of the community. We strive to be one with our cu
 
 ## Summary 
 
-Customer satisfaction Innovative Secure and transparent Opportunity for advancement Teamwork
+Customer satisfaction, Innovative, Secure and transparent, Opportunity
