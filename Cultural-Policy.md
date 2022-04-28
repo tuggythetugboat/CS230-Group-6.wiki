@@ -1,5 +1,3 @@
-## Item 2 Cultural Policy
-
 ## Core Values (A)
 
 Becoming an innovative and technologically advanced company. We strive to be the best at what we do and we desire to be seen as the leader of the Virtual Reality Industry. We also would like our customers to be involved in our development of new features, whether it be things that could be implemented in updates or even whole new headsets. To do this we would take surveys and be involved in the community in order to learn the wants of VR users.
