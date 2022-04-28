@@ -25,7 +25,7 @@ _**What is the purpose, values and mission? How can the startup have an impact? 
 
 ## External Opportunities 
 
-_**Opportunities like co-marketing (i.e. how your new**_
+_**Opportunities like Co-Marketing**_
 
 - We can say that we partnered up with google to bring good camera quality and video for our VR headsets and easy to use features with google assistance.
 
