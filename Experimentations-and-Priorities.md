@@ -8,4 +8,4 @@
 
 ## Priorities
 
-Give which experiment/hypothesis you will test first --as it is a high priority Within our prototype launch and consumer feedback, creating our prototype of most used topics with the VR and receiving data from local universities we can see how we can improve our presales. This experiment is a high priority since consumers will stop using Oasis if they find the product not useful in their daily lives. By collecting from universities, we can retrieve data from teens to adults.
+- Within our prototype launch and consumer feedback, creating our prototype of most used topics with the VR and receiving data from local universities we can see how we can improve our presales. This experiment is a high priority since consumers will stop using Oasis if they find the product not useful in their daily lives. By collecting from universities, we can retrieve data from teens to adults. 
