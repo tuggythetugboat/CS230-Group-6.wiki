@@ -111,4 +111,4 @@ _**Objective: make 100 collaborations with companies, social media starts, actor
 
 ## Slogan 
 
-Join the Community, Find Your Oasis
+- Join the Community, Find Your Oasis
