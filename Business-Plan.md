@@ -25,7 +25,7 @@ _**What is the purpose, values and mission? How can the startup have an impact? 
 
 ## External Opportunities 
 
-_**Opportunities like Co-Marketing**_
+_**Opportunities & Co-Marketing**_
 
 - We can say that we partnered up with google to bring good camera quality and video for our VR headsets and easy to use features with google assistance.
 
@@ -43,7 +43,7 @@ _**Funding opportunities**_
 
 - _**Co-Development:**_    Partner up with various game developers, and companies such as Sony and Microsoft in order to provide our users with a cross-platform experience.
 
-- _**Special conferences, trade meetings where you could present your product/service:**_     We can go to the E3 exhibition. E3 is a trade event for the video game industry. The Entertainment Software Association organizes and presents E3, which many developers, publishers, hardware and accessory manufacturers use to introduce and advertise upcoming games and game-related merchandise to retailers and to members of the press. 
+- _**Special conferences:**_     We can go to the E3 exhibition. E3 is a trade event for the video game industry. The Entertainment Software Association organizes and presents E3, which many developers, publishers, hardware and accessory manufacturers use to introduce and advertise upcoming games and game-related merchandise to retailers and to members of the press. 
 
 ⠀⠀⠀**URL:** [https://e3expo.com](https://e3expo.com/)
 
